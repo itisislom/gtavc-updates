@@ -1,7 +1,7 @@
 {
-  "version": "1.2.14",
-  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.14/update.zip",
-  "message": "Dynamic Shadows v2 (weapon & bike rider shadows) & Realistic NPC Weapon Panic filter",
+  "version": "1.2.15",
+  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.15/update.zip",
+  "message": "First-Person fixes: free mouse look while swimming, climb unfreeze, and 1P->3P camera alignment",
   "mandatory": true,
-  "sha256": "1bf5e04711bc5de4a683ab51783a5bf5445a0b8c4ec1a5b132a5f6b495245e3c"
+  "sha256": "e22247b8e364425e92287db7894f87ac74d1d9e3842d11ebef6ef694b86915fe"
 }
