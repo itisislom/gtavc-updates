@@ -1,7 +1,7 @@
 {
-  "version": "1.2.13",
-  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.13/update.zip",
-  "message": "Added Dynamic Shadows v1, smooth post-roll aim (SitAimTumbling v2), and fixed EnterAsPassenger (G key)",
+  "version": "1.2.14",
+  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.14/update.zip",
+  "message": "Dynamic Shadows v2 (weapon & bike rider shadows) & Realistic NPC Weapon Panic filter",
   "mandatory": true,
-  "sha256": "b333a115bdcda9718b2c5fdc9e8cf1c53f149fa989cc111ce0320e9f269ea046"
+  "sha256": "1bf5e04711bc5de4a683ab51783a5bf5445a0b8c4ec1a5b132a5f6b495245e3c"
 }
