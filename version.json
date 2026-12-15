@@ -1,7 +1,7 @@
 {
-  "version": "1.2.12",
-  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.12/update.zip",
-  "message": "Updated ClimbVC v2 with Tommy voice reactions and landing footstep sounds",
+  "version": "1.2.13",
+  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.13/update.zip",
+  "message": "Added Dynamic Shadows v1, smooth post-roll aim (SitAimTumbling v2), and fixed EnterAsPassenger (G key)",
   "mandatory": true,
-  "sha256": "cf65330c4dfa8e801193bdcebc400add81d81d19862fd473d22d4f8f4d399f34"
+  "sha256": "b333a115bdcda9718b2c5fdc9e8cf1c53f149fa989cc111ce0320e9f269ea046"
 }
