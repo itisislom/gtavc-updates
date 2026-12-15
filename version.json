@@ -1,7 +1,7 @@
 {
-  "version": "1.1.3",
-  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.1.3/update.zip",
-  "message": "Fix player model streaming sync and map F10 menu to F8",
+  "version": "1.2.11",
+  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.11/update.zip",
+  "message": "Added Crouch Aim Rolling (SitAimTumbling) and SwimVC v2 (submerged vehicle exit, 3D water ripples, smooth exit audio)",
   "mandatory": true,
-  "sha256": "8d73db31a8f74ba9709c72b9740209378126ac9a20b1932ce180cc1d9bbb47c8"
+  "sha256": "62df0e223afbd9fb068542319a28ece931f7ce9f68f7ecc124655904896d7d34"
 }
