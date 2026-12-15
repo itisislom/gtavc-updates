@@ -1,7 +1,7 @@
 {
-  "version": "1.2.11",
-  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.11/update.zip",
-  "message": "Added Crouch Aim Rolling (SitAimTumbling) and SwimVC v2 (submerged vehicle exit, 3D water ripples, smooth exit audio)",
+  "version": "1.2.12",
+  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.12/update.zip",
+  "message": "Updated ClimbVC v2 with Tommy voice reactions and landing footstep sounds",
   "mandatory": true,
-  "sha256": "62df0e223afbd9fb068542319a28ece931f7ce9f68f7ecc124655904896d7d34"
+  "sha256": "cf65330c4dfa8e801193bdcebc400add81d81d19862fd473d22d4f8f4d399f34"
 }
