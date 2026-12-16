@@ -1,7 +1,7 @@
 {
-  "version": "1.2.15",
-  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.15/update.zip",
-  "message": "First-Person fixes: free mouse look while swimming, climb unfreeze, and 1P->3P camera alignment",
+  "version": "1.2.16",
+  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.16/update.zip",
+  "message": "PoliceModernLogicVC (GTA V-style police AI, radar & disguise) + ClimbVC/SwimVC 3D audio & ledge hang",
   "mandatory": true,
-  "sha256": "e22247b8e364425e92287db7894f87ac74d1d9e3842d11ebef6ef694b86915fe"
+  "sha256": "477fc2ee72ca59a84f3885ae56b924cd698ec2864a7c031663fd932b38123ee7"
 }
