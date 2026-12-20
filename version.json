@@ -1,7 +1,7 @@
 {
-  "version": "1.2.16",
-  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.16/update.zip",
-  "message": "PoliceModernLogicVC (GTA V-style police AI, radar & disguise) + ClimbVC/SwimVC 3D audio & ledge hang",
+  "version": "1.2.17",
+  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.17/update.zip",
+  "message": "SwimVC fixes: native stamina drain/recovery in water and Sea Sparrow water boarding",
   "mandatory": true,
-  "sha256": "477fc2ee72ca59a84f3885ae56b924cd698ec2864a7c031663fd932b38123ee7"
+  "sha256": "3f4ba8f33590077c928a9f318e701c222b6e84606149dc11b4bb6a5b2082e8d4"
 }
