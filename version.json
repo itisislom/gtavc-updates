@@ -1,7 +1,7 @@
 {
-  "version": "1.2.17",
-  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.17/update.zip",
-  "message": "SwimVC fixes: native stamina drain/recovery in water and Sea Sparrow water boarding",
+  "version": "1.2.18",
+  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.18/update.zip",
+  "message": "ClimbVC hang fixes, DynamicShadowsVC smooth blur & Banshee/open-top fixes, SwimVC no-weapon-in-water & water droplets/underwater FX",
   "mandatory": true,
-  "sha256": "3f4ba8f33590077c928a9f318e701c222b6e84606149dc11b4bb6a5b2082e8d4"
+  "sha256": "b67a15fd861dac3dc659726e3ff1f3c25d8c6c1b7d202645827bf2fece269783"
 }
