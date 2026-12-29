@@ -1,7 +1,7 @@
 {
-  "version": "1.2.18",
-  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.18/update.zip",
-  "message": "ClimbVC hang fixes, DynamicShadowsVC smooth blur & Banshee/open-top fixes, SwimVC no-weapon-in-water & water droplets/underwater FX",
+  "version": "1.2.19",
+  "download_url": "https://github.com/itisislom/gtavc-updates/releases/download/v1.2.19/update.zip",
+  "message": "SwimVC & ClimbVC: fix for the ~20s hang/crash when exiting the game, SwimVC: fix for the falling animation after a high dive into water",
   "mandatory": true,
-  "sha256": "b67a15fd861dac3dc659726e3ff1f3c25d8c6c1b7d202645827bf2fece269783"
+  "sha256": "c414d4e7868e572648a2b23f618ed4e25de2ceb54080dace2be824ba511eca44"
 }
